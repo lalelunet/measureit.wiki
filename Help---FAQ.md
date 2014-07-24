@@ -244,11 +244,12 @@ This is because of there are many automated bots outside there that are scanning
 
 Yes you can but you should not!
 
-This means not that the measureit image is not compatible with it. This is because of it will doing things in the background you possible not understand and you are not the first user of measureit that click on a update button and then the image is crashed and not longer working.
+This means not that the measureit image is not compatible with it. This is because of it will doing things in the background you possible do not understand and you are not the first user of measureit that click on a update button and then the image is crashed and not longer working.
 
-It is a cool software that helps to learn how things are working that nothing you want to use on a production system :)
+It is a cool software that helps to learn how things are working but it is nothing you want to use on a production system :)
 
-Is there a API to use the usage data in other applications?
+**Is there a API to use the usage data in other applications?**
 
 Yes. Take a look here:
 https://code.google.com/p/measureit/wiki/API_Documentation
+
