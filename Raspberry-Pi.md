@@ -36,6 +36,7 @@ The username and the password from the image is the default one from the raspian
 User: pi
 Pass: raspberry
 
+The mysql root password is: raspberry
 
 The directories from measureit you can reach per samba share.
 
