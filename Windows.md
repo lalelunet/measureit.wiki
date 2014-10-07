@@ -3,6 +3,10 @@
 Note: This instructions are for version 112. This is the latest version I have tested. There are some users out there running the newest version on windows. Feel free to send me feedback if you run newer versions on windows or if you believe you want to support the windows users in the project :D
 I am not longer interested to support Microsoft crappy spy software.
 
+* Edit *
+
+I remove the windows support from measureit since version 117. There are just some lines of code that was different from the linux code. [See commit if you are interested in] (https://github.com/lalelunet/measureit/commit/3aed0bbb08679ce84010edc96a23fdfc6baac1f0)
+
 You had to install some software to get this thing running. The URLs to the pages are from the packages I use. These sites must not be the "original pages". They come up on my search in the internet. There are certainly more sites that share these packages...
 
 
