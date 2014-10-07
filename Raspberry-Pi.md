@@ -38,35 +38,51 @@ Pass: raspberry
 
 The mysql root password is: raspberry
 
-The directories from measureit you can reach per samba share.
+The directory from measureit you can reach per samba share.
 
 /web - public files 
 
-/usr/local/measureit - private files f.e. the data grabber
+/web/measureit/measureit_public_html - web server directory
+
+/web/measureit/measureit_system_files - private files f.e. the data grabber
+
+/usr/local/measureit ( until version 116 ) 
 
 The username is web and the password is raspberry
 
+
 You can reach the Raspberry Pi with 2 pre configured ip adresses and with the ip you get from dhcp
+
+Until version 116
 
 10.0.0.99 with the gateway 10.0.0.1
 
 192.168.0.99 with the gateway 192.168.0.1
 
-[Here you will find informations how to flash the image] (http://elinux.org/RPi_Easy_SD_Card_Setup)
+Since version 117
 
-[To enlarge your image if you have a SD-Card > 4GB take a look here]
-http://elinux.org/RPi_Resize_Flash_Partitions
+10.0.0.102 with the gateway 10.0.0.1
+
+192.168.0.102 with the gateway 192.168.0.1
+
+
+[Here you will find informations how to flash the image](http://elinux.org/RPi_Easy_SD_Card_Setup)
+
+[To enlarge your image if you have a SD-Card > 4GB take a look here] (http://elinux.org/RPi_Resize_Flash_Partitions)
+
 Meanwhile the resizing from the partition can be done with the raspy-config program too.
 
-The download is to big to hosting it on github. 
 
+The download is to big to hosting it on github. 
 So I share it with a download service. Warning. It uses flash :(
 
 If you know an other one where big files are no problem please let me know
 
 Feedback welcome :)
 
+
 **Ahhh. By the way: If you plan to do a apt-get upgrade on the image please answer with NO if you will be asked if the config file from php and nginx should be replaced with the distribution version or your nice image is broken ;)**
+
 
 Version 116
 
