@@ -2,7 +2,8 @@
 To use measureit you need the following hardware:
 
 * a computer  
-this can be an old home computer that is not longer used. The hardware can be very old. Very old means that 64 MB Ram is more than enough... or a new small laptop that is not consumed much energy. But we want to save energy and so it is the best to use a mini pc
+this can be an old home computer that is not longer used. The hardware can be very old. Very old means that 64 MB Ram is more than enough...  
+But we want to save energy and so it is the best to use a mini pc
 
 * a new mini computer  
 Measureit is working on nearly all devices with a linux/unix os. Use a new small mini pc like the [Raspberry Pi](http://www.raspberrypi.org/), a Cutiboard, CUBox, Odroid and so on...
