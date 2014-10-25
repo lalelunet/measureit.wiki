@@ -83,6 +83,10 @@ Feedback welcome :)
 
 **Ahhh. By the way: If you plan to do a apt-get upgrade on the image please answer with NO if you will be asked if the config file from php and nginx should be replaced with the distribution version or your nice image is broken ;)**
 
+Version 117
+
+2014-10-05-wheezy-raspbian-measureit-117-4gb.img.zip 1.30 GB  
+https://mega.co.nz/#!LQMViKwR!Ouy1deDvd6kd8Z3foh0tLyV20cvcF4qWSvCWt8mTiNU  
 
 Version 116
 
