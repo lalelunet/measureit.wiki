@@ -168,6 +168,6 @@ Copy the startup script to svc
 You are done!
 Open your Browser an type in localhost. You can see the start page. Go to the tab Setup and change the data from the sensor or add additional sensors. Have a lot of fun :)
 
-[AND NOW GO TO THE FAQ PAGE AND READ THE SECURITY PART. THIS IS IMPORTANT!       :)](https://github.com/lalelunet/measureit/wiki/Help---FAQ)
+[AND NOW GO TO THE FAQ PAGE AND READ THE SECURITY PART. THIS IS IMPORTANT!       :)](https://github.com/lalelunet/measureit/wiki/Help---FAQ#security)
 
 [Here you will find informations to set up your sensors and clamps and other useful informations how to use measureit](https://github.com/lalelunet/measureit/wiki/Usage---Setup-from-measureit)
