@@ -228,7 +228,12 @@ The sensor / clamp name is displaying the latest position from the sensor. If yo
 
 ### How to install phpMyAdmin to make the SQL stuff easier?
 
-Do not try to get it running with apt-get. The measureit image is designed to be fast with no overhead installed. If you do it with apt-get a lot of useless software is installed too and sometimes you can get problem with missing dependents.
+Use [adminer](http://sourceforge.net/projects/adminer/) instead of phpMyAdmin. Adminer is in my opinion the best solution currently to make sql administration over the web. It is a single file and very fast....
+  
+There is always the newest version installed in measureit.   
+Just open "http://YOUR_ADDRESS/php/adminer.php" 
+
+If you want to use phpMyAdmin nevertheless do not try to get it running with apt-get. The measureit image is designed to be fast with no overhead installed. If you do it with apt-get a lot of useless software is installed too and sometimes you can get problem with missing dependents.
 
 You can just download it and move the extracted folder into /web/measureit and then you can use it.
 
