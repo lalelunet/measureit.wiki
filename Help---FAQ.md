@@ -12,6 +12,33 @@ All commands had to be done as user root. On the Raspberry PI you can change to 
 
 `sudo bash`
 
+### How do I update my measureit installation?  
+ 
+Since Version 117 measureit is a git repository. This means you can update it without replacing files manually. The main version 117 will be online until there are really important changes at the operating system.
+ 
+If you need to update to a new base system f.e. 118 you get instructions how to do this [here](https://github.com/lalelunet/measureit/wiki/Update-instructions) 
+
+To update your installation to the latest version online you can use git. You can do this every time when there are new commits. Changes will be pushed to [this rss url](https://github.com/lalelunet/measureit/commits/master.atom) 
+
+The owner of the web directory and the git repository on the pi is web. So first became user web. You had to be root when doing this.
+
+`su - web` 
+ 
+Then change to the measureit directory 
+ 
+`cd /web/measureit` 
+
+Now you can update your installation with 
+ 
+`git pull` 
+
+If there a changes online they will be merged to your local installation and your measureit is up to date. New files will be added automatically.
+ 
+To change back to user root you can do this with 
+ 
+`exit` 
+
+
 ### Does my system support the USB cable?
 
 Plug in the cable and run the following command in your konsole:
