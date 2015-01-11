@@ -55,7 +55,9 @@ Meanwhile the resizing from the partition can be done with the raspy-config prog
 The download is to big to hosting it on github.  
 So I share it with a download service. Warning. It uses flash :(  
   
-If you know an other one where big files are no problem please let me know
+If you know an other one where big files are no problem please let me know 
+ 
+To get your installation to the latest version online you can use [git](https://github.com/lalelunet/measureit/wiki/Help---FAQ#how-do-i-update-my-measureit-installation).
   
 Feedback welcome :)  
   
