@@ -1,6 +1,35 @@
 # Update instructions
 Here you find update instructions if you are using a previous version from measureit. If you are new to measureit you can ignore this page. All you need you will find in the download. To get your measureit to the latest version online you can use [git](https://github.com/lalelunet/measureit/wiki/Help---FAQ#how-do-i-update-my-measureit-installation)  
 
+## Version 116 -> Version XXX
+The easiest way to update your installation is to create a backup with the backup funktion in the setup gui from measureit and import the backup into a new installed measureit image.
+ 
+Download your backup and install the new measureit image on you sdcard.
+Then copy the backup file into the new image in the measureit_system_files folder.
+ 
+Replace the name of the backup with your backup file name
+  
+Open a console to your pi. Became root with
+ 
+`sudo bash` 
+ 
+change to the backup directory and extract the backup file on console:
+ 
+`cd /web/measureit/measureit_system_files/` 
+ 
+`gunzip measureit_backup_XXXXXX-XXXXXX.gz `
+ 
+Then play in the backup into your datase 
+ 
+`cat measureit_backup_XXXXXX-XXXXXX | mysql -uroot -p measure_it`
+ 
+Restart the grabber 
+ 
+`svc -t /service/measureit`
+ 
+Now all your data and settings are available in the new image.
+
+
 ## Version 115 -> Version 116
 
 Download the newest version, extract it and change into the new directory.
