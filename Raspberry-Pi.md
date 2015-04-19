@@ -83,18 +83,3 @@ Version 117
 2014-10-05-wheezy-raspbian-measureit-117-4gb.img.zip 1.30 GB  
 https://mega.co.nz/#!LQMViKwR!Ouy1deDvd6kd8Z3foh0tLyV20cvcF4qWSvCWt8mTiNU  
 
-Version 116  
-2014-04-18-wheezy-raspbian-measureit-116-4gb.img.zip (1.10 GB)  
-https://mega.co.nz/#!PVMjHYiC!sCG1c4tpUiINOUKGEg7bIfZWOVMxsGpxJO5jhVd40vM  
-  
-Version 115  
-2013-06-23-wheezy-raspbian-measureit-115-4gb.img.zip (613.3 MB)  
-https://mega.co.nz/#!WJcGibRA!RWjoBw7W3iJIGBepwmBI4QyepQomeQ0PYnBsuqziZCk  
-  
-Version: 114  
-2013-02-09-wheezy-raspbian-measureit-114-4gb-final.tgz (615.4 MB)  
-https://mega.co.nz/#!mA1nQJTb!FJiWmz7Z55PNqe7OdzCVh2Cug1ZTDlan4DI1pyJCcvM  
-  
-Version 113  
-2012-12-16-wheezy-raspbian-measureit-113-4gb-complete.tgz (610.1 MB)
-https://mega.co.nz/#!3ZtQhQSJ!KEi27jJ2oMwA2St9joIvUAN6O38zqqELZcTb7K-zOTI
