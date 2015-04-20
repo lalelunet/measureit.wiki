@@ -53,10 +53,11 @@ You can reach the Raspberry Pi with 2 pre configured ip adresses and with the ip
 **Since version 118**  
 10.0.0.102 with the gateway 10.0.0.1  
 192.168.0.102 with the gateway 192.168.0.1  
-fe80::ba27:ebff:fe00:102/64 (not shure that this will work in all networks)  
-fe80::ba27:ebff:fe00:804d/64 (not shure that this will work in all networks)
+fe80::ba27:ebff:fe00:102/64 (not sure that this will work in all networks)  
+fe80::ba27:ebff:fe00:804d/64 (not sure that this will work in all networks)
 
-
+The image is working with version 1 and 2. 
+ 
 [Here you will find informations how to flash the image](http://elinux.org/RPi_Easy_SD_Card_Setup)  
 [To enlarge your image if you have a SD-Card > 4GB take a look here] (http://elinux.org/RPi_Resize_Flash_Partitions)  
   
