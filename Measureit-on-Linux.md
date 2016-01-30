@@ -7,7 +7,7 @@ The data cable driver you need is available since kernel version 2.6.30 so that 
 **You will need:**  
   
 a webserver ( apache, lighttpd, nginx, etc )  
-mysql database server ( version > 5 )  
+mysql / mariadb database server
 php5  
 git  
 python and some python modules  
@@ -25,8 +25,9 @@ I use this path in the instructions. You had to fit it to your needs:
 /your/web/directory/  
   
 You have a already running a server and the next few steps are ridiculous and are only used for warm up?  
-If you want you can use my [copy/paste wiki] (http://71421.de).  
+If you want you can use my [copy/paste wiki] (http://81624.de).  
 Be warned. It is not well documented.  
+  
 Here are the steps in short :)
 * Use git to clone the repository  
 * Point a new host in your webserver to the measureit/measureit_public_html directory  
