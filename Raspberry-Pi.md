@@ -73,7 +73,7 @@ Feedback welcome :)
 **Ahhh. By the way: If you plan to do a apt-get upgrade on the image please answer with NO if you will be asked if the config file from php and nginx should be replaced with the distribution version or your nice image is broken ;)**  
   
 Version 119  
-2016-02-02-raspian-measureit-119-2gb.zip 564,1 MB
+2016-02-02-raspian-measureit-119-2gb.zip 564,1 MB  
 https://mega.nz/#!HQsQVKyL!mD2TaYREJwHYMAbHEo5VEAuzINhlbsjIX6gDGX8_tj8
 
   
