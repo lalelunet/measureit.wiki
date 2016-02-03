@@ -81,7 +81,6 @@ Version 118
 2015-04-19-raspbian-measureit-118-4gb.zip 1.49 GB  
 https://mega.co.nz/#!uN8g2KLY!WpsqCf5btR6YOWhP_HKS45cwDAPT8D5EQikfm7NMBV4
   
-older versions  
   
 Version 117  
 2014-10-05-wheezy-raspbian-measureit-117-4gb.img.zip 1.30 GB  
