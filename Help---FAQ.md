@@ -68,7 +68,7 @@ To start it after debugging do a
 
 This will write debugging information in the measure.log
 
-`/usr/bin/python /usr/local/measureit/python/data-input.py debug`
+`/usr/bin/python /web/measureit/measureit_system_files/python/data-input.py`
 
 You should now see the xml data stream and in the log are detailed informations.
 Press ctrl+c to get back control of the konsole
@@ -76,7 +76,7 @@ Press ctrl+c to get back control of the konsole
 To create a log file from the XML Output from your Current Cost device you can do the following.
 This will write the original XML into the file /tmp/mylogfile.txt
 
-`/usr/bin/python /usr/local/measureit/python/data-input.py test > /tmp/mylogfile.txt`
+`/usr/bin/python /web/measureit/measureit_system_files/python/data-input.py > /tmp/mylogfile.txt`
 
 If you want to see very detailed informations you can start it with "debug v". This will create **very very very much informations** in the log. It is not necessary in the most cases.  
 
