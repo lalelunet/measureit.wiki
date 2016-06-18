@@ -68,7 +68,7 @@ To start it after debugging do a
 
 This will write debugging information in the measure.log
 
-`/usr/bin/python /web/measureit/measureit_system_files/python/data-input.py`
+`/usr/bin/python /web/measureit/measureit_system_files/python/data-input.py debug`
 
 You should now see the xml data stream and in the log are detailed informations.
 Press ctrl+c to get back control of the konsole
