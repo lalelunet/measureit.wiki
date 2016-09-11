@@ -1,5 +1,5 @@
 Measureit runs on a Raspberry Pi without problems.  
-I recommend the usage from a pre configured iso image where all software is installed.  
+[I recommend the usage from a pre configured iso image where all software is installed](https://github.com/lalelunet/measureit/releases)  
 
 The setup is lightweight, very fast and did not need much system resources so you can do additional things with your pi.
 
@@ -54,7 +54,7 @@ You can reach the Raspberry Pi with 2 pre configured ip adresses and with the ip
 fe80::ba27:ebff:fe00:102/64 (not sure that this will work in all networks)  
 fe80::ba27:ebff:fe00:804d/64 (not sure that this will work in all networks)
 
-The image is working with the PI version 1 and 2. 
+The image is working with the PI version 1, 2, 3. 
  
 [Here you will find informations how to flash the image](http://elinux.org/RPi_Easy_SD_Card_Setup)  
 [To enlarge your image if you have a SD-Card > 4GB take a look here] (http://elinux.org/RPi_Resize_Flash_Partitions)  
@@ -71,21 +71,8 @@ To get your installation to the latest version online you can use [git](https://
 Feedback welcome :)  
   
 **Ahhh. By the way: If you plan to do a apt-get upgrade on the image please answer with NO if you will be asked if the config file from php and nginx should be replaced with the distribution version or your nice image is broken ;)**  
-  
-Version 119  
-https://github.com/lalelunet/measureit/releases/tag/v119  
-2016-02-02-raspian-measureit-119-2gb.zip 564,1 MB  
-https://mega.nz/#!HQsQVKyL!mD2TaYREJwHYMAbHEo5VEAuzINhlbsjIX6gDGX8_tj8
+ 
+[Download](https://github.com/lalelunet/measureit/releases)  
 
-
-  
-Version 118  
-2015-04-19-raspbian-measureit-118-4gb.zip 1.49 GB  
-https://mega.co.nz/#!uN8g2KLY!WpsqCf5btR6YOWhP_HKS45cwDAPT8D5EQikfm7NMBV4
-  
-  
-Version 117  
-2014-10-05-wheezy-raspbian-measureit-117-4gb.img.zip 1.30 GB  
-https://mega.co.nz/#!LQMViKwR!Ouy1deDvd6kd8Z3foh0tLyV20cvcF4qWSvCWt8mTiNU  
 
 
