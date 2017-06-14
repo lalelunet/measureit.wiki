@@ -1,4 +1,3 @@
-# The end of the measureit project ?! #
 
 On Oct 5, 2010 I share the first running version from measureit with the community. The hardware I use was the energy monitors from Current Cost Ltd. This company went into liquidation in September 2015 and meanwhile you can not buy their hardware any more. As a result the community is not longer growing. 
 
